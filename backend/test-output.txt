@@ -1,0 +1,1298 @@
+
+> backend@1.0.0 test
+> jest complete-workflow.e2e.test.ts --runInBand --verbose
+
+  console.error
+    Translation error: AxiosError {
+      message: 'Request failed with status code 400',
+      name: 'AxiosError',
+      code: 'ERR_BAD_REQUEST',
+      config: {
+        transitional: {
+          silentJSONParsing: true,
+          forcedJSONParsing: true,
+          clarifyTimeoutError: false
+        },
+        adapter: [ 'xhr', 'http', 'fetch' ],
+        transformRequest: [ [Function: transformRequest] ],
+        transformResponse: [ [Function: transformResponse] ],
+        timeout: 0,
+        xsrfCookieName: 'XSRF-TOKEN',
+        xsrfHeaderName: 'X-XSRF-TOKEN',
+        maxContentLength: -1,
+        maxBodyLength: -1,
+        env: { FormData: [Function [FormData]], Blob: [class Blob] },
+        validateStatus: [Function: validateStatus],
+        headers: Object [AxiosHeaders] {
+          Accept: 'application/json, text/plain, */*',
+          'Content-Type': 'application/x-www-form-urlencoded',
+          'User-Agent': 'axios/1.12.2',
+          'Accept-Encoding': 'gzip, compress, deflate, br'
+        },
+        params: {
+          q: 'E2E Test Chocolate Bar - Updated',
+          target: 'en',
+          key: 'your-translation-api-key'
+        },
+        method: 'post',
+        url: 'https://translation.googleapis.com/language/translate/v2',
+        data: null,
+        allowAbsoluteUrls: true
+      },
+      request: <ref *1> ClientRequest {
+        _events: [Object: null prototype] {
+          abort: [Function (anonymous)],
+          aborted: [Function (anonymous)],
+          connect: [Function (anonymous)],
+          error: [Function (anonymous)],
+          socket: [Function (anonymous)],
+          timeout: [Function (anonymous)],
+          finish: [Function: requestOnFinish]
+        },
+        _eventsCount: 7,
+        _maxListeners: undefined,
+        outputData: [],
+        outputSize: 0,
+        writable: true,
+        destroyed: true,
+        _last: false,
+        chunkedEncoding: false,
+        shouldKeepAlive: true,
+        maxRequestsOnConnectionReached: false,
+        _defaultKeepAlive: true,
+        useChunkedEncodingByDefault: true,
+        sendDate: false,
+        _removedConnection: false,
+        _removedContLen: false,
+        _removedTE: false,
+        strictContentLength: false,
+        _contentLength: 0,
+        _hasBody: true,
+        _trailer: '',
+        finished: true,
+        _headerSent: true,
+        _closed: true,
+        socket: TLSSocket {
+          _tlsOptions: [Object],
+          _secureEstablished: true,
+          _securePending: false,
+          _newSessionPending: false,
+          _controlReleased: true,
+          secureConnecting: false,
+          _SNICallback: null,
+          servername: 'translation.googleapis.com',
+          alpnProtocol: false,
+          authorized: true,
+          authorizationError: null,
+          encrypted: true,
+          _events: [Object: null prototype],
+          _eventsCount: 9,
+          connecting: false,
+          _hadError: false,
+          _parent: null,
+          _host: 'translation.googleapis.com',
+          _closeAfterHandlingError: false,
+          _readableState: [ReadableState],
+          _writableState: [WritableState],
+          allowHalfOpen: false,
+          _maxListeners: undefined,
+          _sockname: null,
+          _pendingData: null,
+          _pendingEncoding: '',
+          server: undefined,
+          _server: null,
+          ssl: [TLSWrap],
+          _requestCert: true,
+          _rejectUnauthorized: true,
+          timeout: 5000,
+          parser: null,
+          _httpMessage: null,
+          [Symbol(alpncallback)]: null,
+          [Symbol(res)]: [TLSWrap],
+          [Symbol(verified)]: true,
+          [Symbol(pendingSession)]: null,
+          [Symbol(async_id_symbol)]: -1,
+          [Symbol(kHandle)]: [TLSWrap],
+          [Symbol(lastWriteQueueSize)]: 0,
+          [Symbol(timeout)]: Timeout {
+            _idleTimeout: 5000,
+            _idlePrev: [TimersList],
+            _idleNext: [Timeout],
+            _idleStart: 3705,
+            _onTimeout: [Function: bound ],
+            _timerArgs: undefined,
+            _repeat: null,
+            _destroyed: false,
+            [Symbol(refed)]: false,
+            [Symbol(kHasPrimitive)]: false,
+            [Symbol(asyncId)]: 3127,
+            [Symbol(triggerId)]: 3125,
+            [Symbol(kResourceStore)]: 'Complete User Workflow E2E Tests Label Generation Flow should generate a PDF label from compliance check'
+          },
+          [Symbol(kBuffer)]: null,
+          [Symbol(kBufferCb)]: null,
+          [Symbol(kBufferGen)]: null,
+          [Symbol(shapeMode)]: true,
+          [Symbol(kCapture)]: false,
+          [Symbol(kSetNoDelay)]: false,
+          [Symbol(kSetKeepAlive)]: true,
+          [Symbol(kSetKeepAliveInitialDelay)]: 1,
+          [Symbol(kBytesRead)]: 0,
+          [Symbol(kBytesWritten)]: 0,
+          [Symbol(connect-options)]: [Object]
+        },
+        _header: 'POST /language/translate/v2?q=E2E+Test+Chocolate+Bar+-+Updated&target=en&key=your-translation-api-key HTTP/1.1\r\n' +
+          'Accept: application/json, text/plain, */*\r\n' +
+          'Content-Type: application/x-www-form-urlencoded\r\n' +
+          'User-Agent: axios/1.12.2\r\n' +
+          'Accept-Encoding: gzip, compress, deflate, br\r\n' +
+          'Host: translation.googleapis.com\r\n' +
+          'Connection: keep-alive\r\n' +
+          'Content-Length: 0\r\n' +
+          '\r\n',
+        _keepAliveTimeout: 0,
+        _onPendingData: [Function: nop],
+        agent: Agent {
+          _events: [Object: null prototype],
+          _eventsCount: 2,
+          _maxListeners: undefined,
+          defaultPort: 443,
+          protocol: 'https:',
+          options: [Object: null prototype],
+          requests: [Object: null prototype] {},
+          sockets: [Object: null prototype] {},
+          freeSockets: [Object: null prototype],
+          keepAliveMsecs: 1000,
+          keepAlive: true,
+          maxSockets: Infinity,
+          maxFreeSockets: 256,
+          scheduling: 'lifo',
+          maxTotalSockets: Infinity,
+          totalSocketCount: 1,
+          maxCachedSessions: 100,
+          _sessionCache: [Object],
+          [Symbol(shapeMode)]: false,
+          [Symbol(kCapture)]: false
+        },
+        socketPath: undefined,
+        method: 'POST',
+        maxHeaderSize: undefined,
+        insecureHTTPParser: undefined,
+        joinDuplicateHeaders: undefined,
+        path: '/language/translate/v2?q=E2E+Test+Chocolate+Bar+-+Updated&target=en&key=your-translation-api-key',
+        _ended: true,
+        res: IncomingMessage {
+          _events: [Object],
+          _readableState: [ReadableState],
+          _maxListeners: undefined,
+          socket: null,
+          httpVersionMajor: 1,
+          httpVersionMinor: 1,
+          httpVersion: '1.1',
+          complete: true,
+          rawHeaders: [Array],
+          rawTrailers: [],
+          joinDuplicateHeaders: undefined,
+          aborted: false,
+          upgrade: false,
+          url: '',
+          method: null,
+          statusCode: 400,
+          statusMessage: 'Bad Request',
+          client: [TLSSocket],
+          _consuming: true,
+          _dumped: false,
+          req: [Circular *1],
+          _eventsCount: 4,
+          responseUrl: 'https://translation.googleapis.com/language/translate/v2?q=E2E+Test+Chocolate+Bar+-+Updated&target=en&key=your-translation-api-key',
+          redirects: [],
+          [Symbol(shapeMode)]: true,
+          [Symbol(kCapture)]: false,
+          [Symbol(kHeaders)]: [Object],
+          [Symbol(kHeadersCount)]: 24,
+          [Symbol(kTrailers)]: null,
+          [Symbol(kTrailersCount)]: 0
+        },
+        aborted: false,
+        timeoutCb: null,
+        upgradeOrConnect: false,
+        parser: null,
+        maxHeadersCount: null,
+        reusedSocket: false,
+        host: 'translation.googleapis.com',
+        protocol: 'https:',
+        _redirectable: Writable {
+          _events: [Object],
+          _writableState: [WritableState],
+          _maxListeners: undefined,
+          _options: [Object],
+          _ended: true,
+          _ending: true,
+          _redirectCount: 0,
+          _redirects: [],
+          _requestBodyLength: 0,
+          _requestBodyBuffers: [],
+          _eventsCount: 3,
+          _onNativeResponse: [Function (anonymous)],
+          _currentRequest: [Circular *1],
+          _currentUrl: 'https://translation.googleapis.com/language/translate/v2?q=E2E+Test+Chocolate+Bar+-+Updated&target=en&key=your-translation-api-key',
+          [Symbol(shapeMode)]: true,
+          [Symbol(kCapture)]: false
+        },
+        [Symbol(shapeMode)]: false,
+        [Symbol(kCapture)]: false,
+        [Symbol(kBytesWritten)]: 0,
+        [Symbol(kNeedDrain)]: false,
+        [Symbol(corked)]: 0,
+        [Symbol(kOutHeaders)]: [Object: null prototype] {
+          accept: [Array],
+          'content-type': [Array],
+          'user-agent': [Array],
+          'accept-encoding': [Array],
+          host: [Array]
+        },
+        [Symbol(errored)]: null,
+        [Symbol(kHighWaterMark)]: 16384,
+        [Symbol(kRejectNonStandardBodyWrites)]: false,
+        [Symbol(kUniqueHeaders)]: null
+      },
+      response: {
+        status: 400,
+        statusText: 'Bad Request',
+        headers: Object [AxiosHeaders] {
+          vary: 'Origin, X-Origin, Referer',
+          'content-type': 'application/json; charset=UTF-8',
+          date: 'Wed, 22 Oct 2025 05:52:56 GMT',
+          server: 'ESF',
+          'x-xss-protection': '0',
+          'x-frame-options': 'SAMEORIGIN',
+          'x-content-type-options': 'nosniff',
+          'alt-svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000',
+          'transfer-encoding': 'chunked'
+        },
+        config: {
+          transitional: [Object],
+          adapter: [Array],
+          transformRequest: [Array],
+          transformResponse: [Array],
+          timeout: 0,
+          xsrfCookieName: 'XSRF-TOKEN',
+          xsrfHeaderName: 'X-XSRF-TOKEN',
+          maxContentLength: -1,
+          maxBodyLength: -1,
+          env: [Object],
+          validateStatus: [Function: validateStatus],
+          headers: [Object [AxiosHeaders]],
+          params: [Object],
+          method: 'post',
+          url: 'https://translation.googleapis.com/language/translate/v2',
+          data: null,
+          allowAbsoluteUrls: true
+        },
+        request: <ref *1> ClientRequest {
+          _events: [Object: null prototype],
+          _eventsCount: 7,
+          _maxListeners: undefined,
+          outputData: [],
+          outputSize: 0,
+          writable: true,
+          destroyed: true,
+          _last: false,
+          chunkedEncoding: false,
+          shouldKeepAlive: true,
+          maxRequestsOnConnectionReached: false,
+          _defaultKeepAlive: true,
+          useChunkedEncodingByDefault: true,
+          sendDate: false,
+          _removedConnection: false,
+          _removedContLen: false,
+          _removedTE: false,
+          strictContentLength: false,
+          _contentLength: 0,
+          _hasBody: true,
+          _trailer: '',
+          finished: true,
+          _headerSent: true,
+          _closed: true,
+          socket: [TLSSocket],
+          _header: 'POST /language/translate/v2?q=E2E+Test+Chocolate+Bar+-+Updated&target=en&key=your-translation-api-key HTTP/1.1\r\n' +
+            'Accept: application/json, text/plain, */*\r\n' +
+            'Content-Type: application/x-www-form-urlencoded\r\n' +
+            'User-Agent: axios/1.12.2\r\n' +
+            'Accept-Encoding: gzip, compress, deflate, br\r\n' +
+            'Host: translation.googleapis.com\r\n' +
+            'Connection: keep-alive\r\n' +
+            'Content-Length: 0\r\n' +
+            '\r\n',
+          _keepAliveTimeout: 0,
+          _onPendingData: [Function: nop],
+          agent: [Agent],
+          socketPath: undefined,
+          method: 'POST',
+          maxHeaderSize: undefined,
+          insecureHTTPParser: undefined,
+          joinDuplicateHeaders: undefined,
+          path: '/language/translate/v2?q=E2E+Test+Chocolate+Bar+-+Updated&target=en&key=your-translation-api-key',
+          _ended: true,
+          res: [IncomingMessage],
+          aborted: false,
+          timeoutCb: null,
+          upgradeOrConnect: false,
+          parser: null,
+          maxHeadersCount: null,
+          reusedSocket: false,
+          host: 'translation.googleapis.com',
+          protocol: 'https:',
+          _redirectable: [Writable],
+          [Symbol(shapeMode)]: false,
+          [Symbol(kCapture)]: false,
+          [Symbol(kBytesWritten)]: 0,
+          [Symbol(kNeedDrain)]: false,
+          [Symbol(corked)]: 0,
+          [Symbol(kOutHeaders)]: [Object: null prototype],
+          [Symbol(errored)]: null,
+          [Symbol(kHighWaterMark)]: 16384,
+          [Symbol(kRejectNonStandardBodyWrites)]: false,
+          [Symbol(kUniqueHeaders)]: null
+        },
+        data: { error: [Object] }
+      },
+      status: 400
+    }
+
+    [0m [90m 126 |[39m       }
+     [90m 127 |[39m     } [36mcatch[39m (error) {
+    [31m[1m>[22m[39m[90m 128 |[39m       console[33m.[39merror([32m'Translation error:'[39m[33m,[39m error)[33m;[39m
+     [90m     |[39m               [31m[1m^[22m[39m
+     [90m 129 |[39m       [36mthrow[39m [36mnew[39m [33mError[39m([32m`Translation failed: ${error instanceof Error ? error.message : 'Unknown error'}`[39m)[33m;[39m
+     [90m 130 |[39m     }
+     [90m 131 |[39m   }[0m
+
+      at TranslationService.translateText (src/services/translation.service.ts:128:15)
+      at TranslationService.translateProductInfo (src/services/translation.service.ts:61:28)
+      at generateLabel (src/controllers/label.controller.ts:54:27)
+
+  console.warn
+    Translation failed, using original product data: Error: Translation failed: Request failed with status code 400
+        at TranslationService.translateText (C:\Users\HSJEON\Documents\GitHub\Food Labeller\backend\src\services\translation.service.ts:129:13)
+        at processTicksAndRejections (node:internal/process/task_queues:95:5)
+        at TranslationService.translateProductInfo (C:\Users\HSJEON\Documents\GitHub\Food Labeller\backend\src\services\translation.service.ts:61:28)
+        at generateLabel (C:\Users\HSJEON\Documents\GitHub\Food Labeller\backend\src\controllers\label.controller.ts:54:27)
+
+    [0m [90m 57 |[39m       )[33m;[39m
+     [90m 58 |[39m     } [36mcatch[39m (error) {
+    [31m[1m>[22m[39m[90m 59 |[39m       console[33m.[39mwarn([32m'Translation failed, using original product data:'[39m[33m,[39m error)[33m;[39m
+     [90m    |[39m               [31m[1m^[22m[39m
+     [90m 60 |[39m       [90m// Use original product data if translation fails - wrap it in expected structure[39m
+     [90m 61 |[39m       translatedProduct [33m=[39m {
+     [90m 62 |[39m         originalProduct[33m:[39m complianceCheck[33m.[39mproduct[33m,[39m[0m
+
+      at generateLabel (src/controllers/label.controller.ts:59:15)
+
+  console.error
+    Error checking compliance: Error: Regulations not found for country: CA
+        at ComplianceService.validateProduct (C:\Users\HSJEON\Documents\GitHub\Food Labeller\backend\src\services\compliance.service.ts:31:13)
+        at checkCompliance (C:\Users\HSJEON\Documents\GitHub\Food Labeller\backend\src\controllers\compliance.controller.ts:63:20)
+
+    [0m [90m 76 |[39m     res[33m.[39mstatus([35m200[39m)[33m.[39mjson({ complianceCheck[33m:[39m savedCheck })[33m;[39m
+     [90m 77 |[39m   } [36mcatch[39m (error[33m:[39m any) {
+    [31m[1m>[22m[39m[90m 78 |[39m     console[33m.[39merror([32m'Error checking compliance:'[39m[33m,[39m error)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 79 |[39m     
+     [90m 80 |[39m     [36mif[39m (error[33m.[39mmessage[33m?[39m[33m.[39mincludes([32m'Regulations not found'[39m)) {
+     [90m 81 |[39m       res[33m.[39mstatus([35m404[39m)[33m.[39mjson({[0m
+
+      at checkCompliance (src/controllers/compliance.controller.ts:78:13)
+
+  console.error
+    Translation error: AxiosError {
+      message: 'Request failed with status code 400',
+      name: 'AxiosError',
+      code: 'ERR_BAD_REQUEST',
+      config: {
+        transitional: {
+          silentJSONParsing: true,
+          forcedJSONParsing: true,
+          clarifyTimeoutError: false
+        },
+        adapter: [ 'xhr', 'http', 'fetch' ],
+        transformRequest: [ [Function: transformRequest] ],
+        transformResponse: [ [Function: transformResponse] ],
+        timeout: 0,
+        xsrfCookieName: 'XSRF-TOKEN',
+        xsrfHeaderName: 'X-XSRF-TOKEN',
+        maxContentLength: -1,
+        maxBodyLength: -1,
+        env: { FormData: [Function [FormData]], Blob: [class Blob] },
+        validateStatus: [Function: validateStatus],
+        headers: Object [AxiosHeaders] {
+          Accept: 'application/json, text/plain, */*',
+          'Content-Type': 'application/x-www-form-urlencoded',
+          'User-Agent': 'axios/1.12.2',
+          'Accept-Encoding': 'gzip, compress, deflate, br'
+        },
+        params: {
+          q: 'E2E Test Chocolate Bar - Updated',
+          target: 'en',
+          key: 'your-translation-api-key'
+        },
+        method: 'post',
+        url: 'https://translation.googleapis.com/language/translate/v2',
+        data: null,
+        allowAbsoluteUrls: true
+      },
+      request: <ref *1> ClientRequest {
+        _events: [Object: null prototype] {
+          abort: [Function (anonymous)],
+          aborted: [Function (anonymous)],
+          connect: [Function (anonymous)],
+          error: [Function (anonymous)],
+          socket: [Function (anonymous)],
+          timeout: [Function (anonymous)],
+          finish: [Function: requestOnFinish]
+        },
+        _eventsCount: 7,
+        _maxListeners: undefined,
+        outputData: [],
+        outputSize: 0,
+        writable: true,
+        destroyed: true,
+        _last: false,
+        chunkedEncoding: false,
+        shouldKeepAlive: true,
+        maxRequestsOnConnectionReached: false,
+        _defaultKeepAlive: true,
+        useChunkedEncodingByDefault: true,
+        sendDate: false,
+        _removedConnection: false,
+        _removedContLen: false,
+        _removedTE: false,
+        strictContentLength: false,
+        _contentLength: 0,
+        _hasBody: true,
+        _trailer: '',
+        finished: true,
+        _headerSent: true,
+        _closed: true,
+        socket: TLSSocket {
+          _tlsOptions: [Object],
+          _secureEstablished: true,
+          _securePending: false,
+          _newSessionPending: false,
+          _controlReleased: true,
+          secureConnecting: false,
+          _SNICallback: null,
+          servername: 'translation.googleapis.com',
+          alpnProtocol: false,
+          authorized: true,
+          authorizationError: null,
+          encrypted: true,
+          _events: [Object: null prototype],
+          _eventsCount: 9,
+          connecting: false,
+          _hadError: false,
+          _parent: null,
+          _host: 'translation.googleapis.com',
+          _closeAfterHandlingError: false,
+          _readableState: [ReadableState],
+          _writableState: [WritableState],
+          allowHalfOpen: false,
+          _maxListeners: undefined,
+          _sockname: null,
+          _pendingData: null,
+          _pendingEncoding: '',
+          server: undefined,
+          _server: null,
+          ssl: [TLSWrap],
+          _requestCert: true,
+          _rejectUnauthorized: true,
+          timeout: 5000,
+          parser: null,
+          _httpMessage: null,
+          [Symbol(alpncallback)]: null,
+          [Symbol(res)]: [TLSWrap],
+          [Symbol(verified)]: true,
+          [Symbol(pendingSession)]: null,
+          [Symbol(async_id_symbol)]: -1,
+          [Symbol(kHandle)]: [TLSWrap],
+          [Symbol(lastWriteQueueSize)]: 0,
+          [Symbol(timeout)]: Timeout {
+            _idleTimeout: 5000,
+            _idlePrev: [TimersList],
+            _idleNext: [Timeout],
+            _idleStart: 3944,
+            _onTimeout: [Function: bound ],
+            _timerArgs: undefined,
+            _repeat: null,
+            _destroyed: false,
+            [Symbol(refed)]: false,
+            [Symbol(kHasPrimitive)]: false,
+            [Symbol(asyncId)]: 4281,
+            [Symbol(triggerId)]: 4279,
+            [Symbol(kResourceStore)]: 'Complete User Workflow E2E Tests Complete Multi-Country Workflow should generate labels for all countries'
+          },
+          [Symbol(kBuffer)]: null,
+          [Symbol(kBufferCb)]: null,
+          [Symbol(kBufferGen)]: null,
+          [Symbol(shapeMode)]: true,
+          [Symbol(kCapture)]: false,
+          [Symbol(kSetNoDelay)]: false,
+          [Symbol(kSetKeepAlive)]: true,
+          [Symbol(kSetKeepAliveInitialDelay)]: 1,
+          [Symbol(kBytesRead)]: 0,
+          [Symbol(kBytesWritten)]: 0,
+          [Symbol(connect-options)]: [Object]
+        },
+        _header: 'POST /language/translate/v2?q=E2E+Test+Chocolate+Bar+-+Updated&target=en&key=your-translation-api-key HTTP/1.1\r\n' +
+          'Accept: application/json, text/plain, */*\r\n' +
+          'Content-Type: application/x-www-form-urlencoded\r\n' +
+          'User-Agent: axios/1.12.2\r\n' +
+          'Accept-Encoding: gzip, compress, deflate, br\r\n' +
+          'Host: translation.googleapis.com\r\n' +
+          'Connection: keep-alive\r\n' +
+          'Content-Length: 0\r\n' +
+          '\r\n',
+        _keepAliveTimeout: 0,
+        _onPendingData: [Function: nop],
+        agent: Agent {
+          _events: [Object: null prototype],
+          _eventsCount: 2,
+          _maxListeners: undefined,
+          defaultPort: 443,
+          protocol: 'https:',
+          options: [Object: null prototype],
+          requests: [Object: null prototype] {},
+          sockets: [Object: null prototype] {},
+          freeSockets: [Object: null prototype],
+          keepAliveMsecs: 1000,
+          keepAlive: true,
+          maxSockets: Infinity,
+          maxFreeSockets: 256,
+          scheduling: 'lifo',
+          maxTotalSockets: Infinity,
+          totalSocketCount: 1,
+          maxCachedSessions: 100,
+          _sessionCache: [Object],
+          [Symbol(shapeMode)]: false,
+          [Symbol(kCapture)]: false
+        },
+        socketPath: undefined,
+        method: 'POST',
+        maxHeaderSize: undefined,
+        insecureHTTPParser: undefined,
+        joinDuplicateHeaders: undefined,
+        path: '/language/translate/v2?q=E2E+Test+Chocolate+Bar+-+Updated&target=en&key=your-translation-api-key',
+        _ended: true,
+        res: IncomingMessage {
+          _events: [Object],
+          _readableState: [ReadableState],
+          _maxListeners: undefined,
+          socket: null,
+          httpVersionMajor: 1,
+          httpVersionMinor: 1,
+          httpVersion: '1.1',
+          complete: true,
+          rawHeaders: [Array],
+          rawTrailers: [],
+          joinDuplicateHeaders: undefined,
+          aborted: false,
+          upgrade: false,
+          url: '',
+          method: null,
+          statusCode: 400,
+          statusMessage: 'Bad Request',
+          client: [TLSSocket],
+          _consuming: true,
+          _dumped: false,
+          req: [Circular *1],
+          _eventsCount: 4,
+          responseUrl: 'https://translation.googleapis.com/language/translate/v2?q=E2E+Test+Chocolate+Bar+-+Updated&target=en&key=your-translation-api-key',
+          redirects: [],
+          [Symbol(shapeMode)]: true,
+          [Symbol(kCapture)]: false,
+          [Symbol(kHeaders)]: [Object],
+          [Symbol(kHeadersCount)]: 24,
+          [Symbol(kTrailers)]: null,
+          [Symbol(kTrailersCount)]: 0
+        },
+        aborted: false,
+        timeoutCb: null,
+        upgradeOrConnect: false,
+        parser: null,
+        maxHeadersCount: null,
+        reusedSocket: true,
+        host: 'translation.googleapis.com',
+        protocol: 'https:',
+        _redirectable: Writable {
+          _events: [Object],
+          _writableState: [WritableState],
+          _maxListeners: undefined,
+          _options: [Object],
+          _ended: true,
+          _ending: true,
+          _redirectCount: 0,
+          _redirects: [],
+          _requestBodyLength: 0,
+          _requestBodyBuffers: [],
+          _eventsCount: 3,
+          _onNativeResponse: [Function (anonymous)],
+          _currentRequest: [Circular *1],
+          _currentUrl: 'https://translation.googleapis.com/language/translate/v2?q=E2E+Test+Chocolate+Bar+-+Updated&target=en&key=your-translation-api-key',
+          [Symbol(shapeMode)]: true,
+          [Symbol(kCapture)]: false
+        },
+        [Symbol(shapeMode)]: false,
+        [Symbol(kCapture)]: false,
+        [Symbol(kBytesWritten)]: 0,
+        [Symbol(kNeedDrain)]: false,
+        [Symbol(corked)]: 0,
+        [Symbol(kOutHeaders)]: [Object: null prototype] {
+          accept: [Array],
+          'content-type': [Array],
+          'user-agent': [Array],
+          'accept-encoding': [Array],
+          host: [Array]
+        },
+        [Symbol(errored)]: null,
+        [Symbol(kHighWaterMark)]: 16384,
+        [Symbol(kRejectNonStandardBodyWrites)]: false,
+        [Symbol(kUniqueHeaders)]: null
+      },
+      response: {
+        status: 400,
+        statusText: 'Bad Request',
+        headers: Object [AxiosHeaders] {
+          vary: 'Origin, X-Origin, Referer',
+          'content-type': 'application/json; charset=UTF-8',
+          date: 'Wed, 22 Oct 2025 05:52:56 GMT',
+          server: 'ESF',
+          'x-xss-protection': '0',
+          'x-frame-options': 'SAMEORIGIN',
+          'x-content-type-options': 'nosniff',
+          'alt-svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000',
+          'transfer-encoding': 'chunked'
+        },
+        config: {
+          transitional: [Object],
+          adapter: [Array],
+          transformRequest: [Array],
+          transformResponse: [Array],
+          timeout: 0,
+          xsrfCookieName: 'XSRF-TOKEN',
+          xsrfHeaderName: 'X-XSRF-TOKEN',
+          maxContentLength: -1,
+          maxBodyLength: -1,
+          env: [Object],
+          validateStatus: [Function: validateStatus],
+          headers: [Object [AxiosHeaders]],
+          params: [Object],
+          method: 'post',
+          url: 'https://translation.googleapis.com/language/translate/v2',
+          data: null,
+          allowAbsoluteUrls: true
+        },
+        request: <ref *1> ClientRequest {
+          _events: [Object: null prototype],
+          _eventsCount: 7,
+          _maxListeners: undefined,
+          outputData: [],
+          outputSize: 0,
+          writable: true,
+          destroyed: true,
+          _last: false,
+          chunkedEncoding: false,
+          shouldKeepAlive: true,
+          maxRequestsOnConnectionReached: false,
+          _defaultKeepAlive: true,
+          useChunkedEncodingByDefault: true,
+          sendDate: false,
+          _removedConnection: false,
+          _removedContLen: false,
+          _removedTE: false,
+          strictContentLength: false,
+          _contentLength: 0,
+          _hasBody: true,
+          _trailer: '',
+          finished: true,
+          _headerSent: true,
+          _closed: true,
+          socket: [TLSSocket],
+          _header: 'POST /language/translate/v2?q=E2E+Test+Chocolate+Bar+-+Updated&target=en&key=your-translation-api-key HTTP/1.1\r\n' +
+            'Accept: application/json, text/plain, */*\r\n' +
+            'Content-Type: application/x-www-form-urlencoded\r\n' +
+            'User-Agent: axios/1.12.2\r\n' +
+            'Accept-Encoding: gzip, compress, deflate, br\r\n' +
+            'Host: translation.googleapis.com\r\n' +
+            'Connection: keep-alive\r\n' +
+            'Content-Length: 0\r\n' +
+            '\r\n',
+          _keepAliveTimeout: 0,
+          _onPendingData: [Function: nop],
+          agent: [Agent],
+          socketPath: undefined,
+          method: 'POST',
+          maxHeaderSize: undefined,
+          insecureHTTPParser: undefined,
+          joinDuplicateHeaders: undefined,
+          path: '/language/translate/v2?q=E2E+Test+Chocolate+Bar+-+Updated&target=en&key=your-translation-api-key',
+          _ended: true,
+          res: [IncomingMessage],
+          aborted: false,
+          timeoutCb: null,
+          upgradeOrConnect: false,
+          parser: null,
+          maxHeadersCount: null,
+          reusedSocket: true,
+          host: 'translation.googleapis.com',
+          protocol: 'https:',
+          _redirectable: [Writable],
+          [Symbol(shapeMode)]: false,
+          [Symbol(kCapture)]: false,
+          [Symbol(kBytesWritten)]: 0,
+          [Symbol(kNeedDrain)]: false,
+          [Symbol(corked)]: 0,
+          [Symbol(kOutHeaders)]: [Object: null prototype],
+          [Symbol(errored)]: null,
+          [Symbol(kHighWaterMark)]: 16384,
+          [Symbol(kRejectNonStandardBodyWrites)]: false,
+          [Symbol(kUniqueHeaders)]: null
+        },
+        data: { error: [Object] }
+      },
+      status: 400
+    }
+
+    [0m [90m 126 |[39m       }
+     [90m 127 |[39m     } [36mcatch[39m (error) {
+    [31m[1m>[22m[39m[90m 128 |[39m       console[33m.[39merror([32m'Translation error:'[39m[33m,[39m error)[33m;[39m
+     [90m     |[39m               [31m[1m^[22m[39m
+     [90m 129 |[39m       [36mthrow[39m [36mnew[39m [33mError[39m([32m`Translation failed: ${error instanceof Error ? error.message : 'Unknown error'}`[39m)[33m;[39m
+     [90m 130 |[39m     }
+     [90m 131 |[39m   }[0m
+
+      at TranslationService.translateText (src/services/translation.service.ts:128:15)
+      at TranslationService.translateProductInfo (src/services/translation.service.ts:61:28)
+      at generateLabel (src/controllers/label.controller.ts:54:27)
+
+  console.warn
+    Translation failed, using original product data: Error: Translation failed: Request failed with status code 400
+        at TranslationService.translateText (C:\Users\HSJEON\Documents\GitHub\Food Labeller\backend\src\services\translation.service.ts:129:13)
+        at processTicksAndRejections (node:internal/process/task_queues:95:5)
+        at TranslationService.translateProductInfo (C:\Users\HSJEON\Documents\GitHub\Food Labeller\backend\src\services\translation.service.ts:61:28)
+        at generateLabel (C:\Users\HSJEON\Documents\GitHub\Food Labeller\backend\src\controllers\label.controller.ts:54:27)
+
+    [0m [90m 57 |[39m       )[33m;[39m
+     [90m 58 |[39m     } [36mcatch[39m (error) {
+    [31m[1m>[22m[39m[90m 59 |[39m       console[33m.[39mwarn([32m'Translation failed, using original product data:'[39m[33m,[39m error)[33m;[39m
+     [90m    |[39m               [31m[1m^[22m[39m
+     [90m 60 |[39m       [90m// Use original product data if translation fails - wrap it in expected structure[39m
+     [90m 61 |[39m       translatedProduct [33m=[39m {
+     [90m 62 |[39m         originalProduct[33m:[39m complianceCheck[33m.[39mproduct[33m,[39m[0m
+
+      at generateLabel (src/controllers/label.controller.ts:59:15)
+
+  console.error
+    Translation error: AxiosError {
+      message: 'Request failed with status code 400',
+      name: 'AxiosError',
+      code: 'ERR_BAD_REQUEST',
+      config: {
+        transitional: {
+          silentJSONParsing: true,
+          forcedJSONParsing: true,
+          clarifyTimeoutError: false
+        },
+        adapter: [ 'xhr', 'http', 'fetch' ],
+        transformRequest: [ [Function: transformRequest] ],
+        transformResponse: [ [Function: transformResponse] ],
+        timeout: 0,
+        xsrfCookieName: 'XSRF-TOKEN',
+        xsrfHeaderName: 'X-XSRF-TOKEN',
+        maxContentLength: -1,
+        maxBodyLength: -1,
+        env: { FormData: [Function [FormData]], Blob: [class Blob] },
+        validateStatus: [Function: validateStatus],
+        headers: Object [AxiosHeaders] {
+          Accept: 'application/json, text/plain, */*',
+          'Content-Type': 'application/x-www-form-urlencoded',
+          'User-Agent': 'axios/1.12.2',
+          'Accept-Encoding': 'gzip, compress, deflate, br'
+        },
+        params: {
+          q: 'E2E Test Chocolate Bar - Updated',
+          target: 'es',
+          key: 'your-translation-api-key'
+        },
+        method: 'post',
+        url: 'https://translation.googleapis.com/language/translate/v2',
+        data: null,
+        allowAbsoluteUrls: true
+      },
+      request: <ref *1> ClientRequest {
+        _events: [Object: null prototype] {
+          abort: [Function (anonymous)],
+          aborted: [Function (anonymous)],
+          connect: [Function (anonymous)],
+          error: [Function (anonymous)],
+          socket: [Function (anonymous)],
+          timeout: [Function (anonymous)],
+          finish: [Function: requestOnFinish]
+        },
+        _eventsCount: 7,
+        _maxListeners: undefined,
+        outputData: [],
+        outputSize: 0,
+        writable: true,
+        destroyed: true,
+        _last: false,
+        chunkedEncoding: false,
+        shouldKeepAlive: true,
+        maxRequestsOnConnectionReached: false,
+        _defaultKeepAlive: true,
+        useChunkedEncodingByDefault: true,
+        sendDate: false,
+        _removedConnection: false,
+        _removedContLen: false,
+        _removedTE: false,
+        strictContentLength: false,
+        _contentLength: 0,
+        _hasBody: true,
+        _trailer: '',
+        finished: true,
+        _headerSent: true,
+        _closed: true,
+        socket: TLSSocket {
+          _tlsOptions: [Object],
+          _secureEstablished: true,
+          _securePending: false,
+          _newSessionPending: false,
+          _controlReleased: true,
+          secureConnecting: false,
+          _SNICallback: null,
+          servername: 'translation.googleapis.com',
+          alpnProtocol: false,
+          authorized: true,
+          authorizationError: null,
+          encrypted: true,
+          _events: [Object: null prototype],
+          _eventsCount: 9,
+          connecting: false,
+          _hadError: false,
+          _parent: null,
+          _host: 'translation.googleapis.com',
+          _closeAfterHandlingError: false,
+          _readableState: [ReadableState],
+          _writableState: [WritableState],
+          allowHalfOpen: false,
+          _maxListeners: undefined,
+          _sockname: null,
+          _pendingData: null,
+          _pendingEncoding: '',
+          server: undefined,
+          _server: null,
+          ssl: [TLSWrap],
+          _requestCert: true,
+          _rejectUnauthorized: true,
+          timeout: 5000,
+          parser: null,
+          _httpMessage: null,
+          [Symbol(alpncallback)]: null,
+          [Symbol(res)]: [TLSWrap],
+          [Symbol(verified)]: true,
+          [Symbol(pendingSession)]: null,
+          [Symbol(async_id_symbol)]: -1,
+          [Symbol(kHandle)]: [TLSWrap],
+          [Symbol(lastWriteQueueSize)]: 0,
+          [Symbol(timeout)]: Timeout {
+            _idleTimeout: 5000,
+            _idlePrev: [TimersList],
+            _idleNext: [Timeout],
+            _idleStart: 4044,
+            _onTimeout: [Function: bound ],
+            _timerArgs: undefined,
+            _repeat: null,
+            _destroyed: false,
+            [Symbol(refed)]: false,
+            [Symbol(kHasPrimitive)]: false,
+            [Symbol(asyncId)]: 4432,
+            [Symbol(triggerId)]: 4430,
+            [Symbol(kResourceStore)]: 'Complete User Workflow E2E Tests Complete Multi-Country Workflow should generate labels for all countries'
+          },
+          [Symbol(kBuffer)]: null,
+          [Symbol(kBufferCb)]: null,
+          [Symbol(kBufferGen)]: null,
+          [Symbol(shapeMode)]: true,
+          [Symbol(kCapture)]: false,
+          [Symbol(kSetNoDelay)]: false,
+          [Symbol(kSetKeepAlive)]: true,
+          [Symbol(kSetKeepAliveInitialDelay)]: 1,
+          [Symbol(kBytesRead)]: 0,
+          [Symbol(kBytesWritten)]: 0,
+          [Symbol(connect-options)]: [Object]
+        },
+        _header: 'POST /language/translate/v2?q=E2E+Test+Chocolate+Bar+-+Updated&target=es&key=your-translation-api-key HTTP/1.1\r\n' +
+          'Accept: application/json, text/plain, */*\r\n' +
+          'Content-Type: application/x-www-form-urlencoded\r\n' +
+          'User-Agent: axios/1.12.2\r\n' +
+          'Accept-Encoding: gzip, compress, deflate, br\r\n' +
+          'Host: translation.googleapis.com\r\n' +
+          'Connection: keep-alive\r\n' +
+          'Content-Length: 0\r\n' +
+          '\r\n',
+        _keepAliveTimeout: 0,
+        _onPendingData: [Function: nop],
+        agent: Agent {
+          _events: [Object: null prototype],
+          _eventsCount: 2,
+          _maxListeners: undefined,
+          defaultPort: 443,
+          protocol: 'https:',
+          options: [Object: null prototype],
+          requests: [Object: null prototype] {},
+          sockets: [Object: null prototype] {},
+          freeSockets: [Object: null prototype],
+          keepAliveMsecs: 1000,
+          keepAlive: true,
+          maxSockets: Infinity,
+          maxFreeSockets: 256,
+          scheduling: 'lifo',
+          maxTotalSockets: Infinity,
+          totalSocketCount: 1,
+          maxCachedSessions: 100,
+          _sessionCache: [Object],
+          [Symbol(shapeMode)]: false,
+          [Symbol(kCapture)]: false
+        },
+        socketPath: undefined,
+        method: 'POST',
+        maxHeaderSize: undefined,
+        insecureHTTPParser: undefined,
+        joinDuplicateHeaders: undefined,
+        path: '/language/translate/v2?q=E2E+Test+Chocolate+Bar+-+Updated&target=es&key=your-translation-api-key',
+        _ended: true,
+        res: IncomingMessage {
+          _events: [Object],
+          _readableState: [ReadableState],
+          _maxListeners: undefined,
+          socket: null,
+          httpVersionMajor: 1,
+          httpVersionMinor: 1,
+          httpVersion: '1.1',
+          complete: true,
+          rawHeaders: [Array],
+          rawTrailers: [],
+          joinDuplicateHeaders: undefined,
+          aborted: false,
+          upgrade: false,
+          url: '',
+          method: null,
+          statusCode: 400,
+          statusMessage: 'Bad Request',
+          client: [TLSSocket],
+          _consuming: true,
+          _dumped: false,
+          req: [Circular *1],
+          _eventsCount: 4,
+          responseUrl: 'https://translation.googleapis.com/language/translate/v2?q=E2E+Test+Chocolate+Bar+-+Updated&target=es&key=your-translation-api-key',
+          redirects: [],
+          [Symbol(shapeMode)]: true,
+          [Symbol(kCapture)]: false,
+          [Symbol(kHeaders)]: [Object],
+          [Symbol(kHeadersCount)]: 24,
+          [Symbol(kTrailers)]: null,
+          [Symbol(kTrailersCount)]: 0
+        },
+        aborted: false,
+        timeoutCb: null,
+        upgradeOrConnect: false,
+        parser: null,
+        maxHeadersCount: null,
+        reusedSocket: true,
+        host: 'translation.googleapis.com',
+        protocol: 'https:',
+        _redirectable: Writable {
+          _events: [Object],
+          _writableState: [WritableState],
+          _maxListeners: undefined,
+          _options: [Object],
+          _ended: true,
+          _ending: true,
+          _redirectCount: 0,
+          _redirects: [],
+          _requestBodyLength: 0,
+          _requestBodyBuffers: [],
+          _eventsCount: 3,
+          _onNativeResponse: [Function (anonymous)],
+          _currentRequest: [Circular *1],
+          _currentUrl: 'https://translation.googleapis.com/language/translate/v2?q=E2E+Test+Chocolate+Bar+-+Updated&target=es&key=your-translation-api-key',
+          [Symbol(shapeMode)]: true,
+          [Symbol(kCapture)]: false
+        },
+        [Symbol(shapeMode)]: false,
+        [Symbol(kCapture)]: false,
+        [Symbol(kBytesWritten)]: 0,
+        [Symbol(kNeedDrain)]: false,
+        [Symbol(corked)]: 0,
+        [Symbol(kOutHeaders)]: [Object: null prototype] {
+          accept: [Array],
+          'content-type': [Array],
+          'user-agent': [Array],
+          'accept-encoding': [Array],
+          host: [Array]
+        },
+        [Symbol(errored)]: null,
+        [Symbol(kHighWaterMark)]: 16384,
+        [Symbol(kRejectNonStandardBodyWrites)]: false,
+        [Symbol(kUniqueHeaders)]: null
+      },
+      response: {
+        status: 400,
+        statusText: 'Bad Request',
+        headers: Object [AxiosHeaders] {
+          vary: 'Origin, X-Origin, Referer',
+          'content-type': 'application/json; charset=UTF-8',
+          date: 'Wed, 22 Oct 2025 05:52:56 GMT',
+          server: 'ESF',
+          'x-xss-protection': '0',
+          'x-frame-options': 'SAMEORIGIN',
+          'x-content-type-options': 'nosniff',
+          'alt-svc': 'h3=":443"; ma=2592000,h3-29=":443"; ma=2592000',
+          'transfer-encoding': 'chunked'
+        },
+        config: {
+          transitional: [Object],
+          adapter: [Array],
+          transformRequest: [Array],
+          transformResponse: [Array],
+          timeout: 0,
+          xsrfCookieName: 'XSRF-TOKEN',
+          xsrfHeaderName: 'X-XSRF-TOKEN',
+          maxContentLength: -1,
+          maxBodyLength: -1,
+          env: [Object],
+          validateStatus: [Function: validateStatus],
+          headers: [Object [AxiosHeaders]],
+          params: [Object],
+          method: 'post',
+          url: 'https://translation.googleapis.com/language/translate/v2',
+          data: null,
+          allowAbsoluteUrls: true
+        },
+        request: <ref *1> ClientRequest {
+          _events: [Object: null prototype],
+          _eventsCount: 7,
+          _maxListeners: undefined,
+          outputData: [],
+          outputSize: 0,
+          writable: true,
+          destroyed: true,
+          _last: false,
+          chunkedEncoding: false,
+          shouldKeepAlive: true,
+          maxRequestsOnConnectionReached: false,
+          _defaultKeepAlive: true,
+          useChunkedEncodingByDefault: true,
+          sendDate: false,
+          _removedConnection: false,
+          _removedContLen: false,
+          _removedTE: false,
+          strictContentLength: false,
+          _contentLength: 0,
+          _hasBody: true,
+          _trailer: '',
+          finished: true,
+          _headerSent: true,
+          _closed: true,
+          socket: [TLSSocket],
+          _header: 'POST /language/translate/v2?q=E2E+Test+Chocolate+Bar+-+Updated&target=es&key=your-translation-api-key HTTP/1.1\r\n' +
+            'Accept: application/json, text/plain, */*\r\n' +
+            'Content-Type: application/x-www-form-urlencoded\r\n' +
+            'User-Agent: axios/1.12.2\r\n' +
+            'Accept-Encoding: gzip, compress, deflate, br\r\n' +
+            'Host: translation.googleapis.com\r\n' +
+            'Connection: keep-alive\r\n' +
+            'Content-Length: 0\r\n' +
+            '\r\n',
+          _keepAliveTimeout: 0,
+          _onPendingData: [Function: nop],
+          agent: [Agent],
+          socketPath: undefined,
+          method: 'POST',
+          maxHeaderSize: undefined,
+          insecureHTTPParser: undefined,
+          joinDuplicateHeaders: undefined,
+          path: '/language/translate/v2?q=E2E+Test+Chocolate+Bar+-+Updated&target=es&key=your-translation-api-key',
+          _ended: true,
+          res: [IncomingMessage],
+          aborted: false,
+          timeoutCb: null,
+          upgradeOrConnect: false,
+          parser: null,
+          maxHeadersCount: null,
+          reusedSocket: true,
+          host: 'translation.googleapis.com',
+          protocol: 'https:',
+          _redirectable: [Writable],
+          [Symbol(shapeMode)]: false,
+          [Symbol(kCapture)]: false,
+          [Symbol(kBytesWritten)]: 0,
+          [Symbol(kNeedDrain)]: false,
+          [Symbol(corked)]: 0,
+          [Symbol(kOutHeaders)]: [Object: null prototype],
+          [Symbol(errored)]: null,
+          [Symbol(kHighWaterMark)]: 16384,
+          [Symbol(kRejectNonStandardBodyWrites)]: false,
+          [Symbol(kUniqueHeaders)]: null
+        },
+        data: { error: [Object] }
+      },
+      status: 400
+    }
+
+    [0m [90m 126 |[39m       }
+     [90m 127 |[39m     } [36mcatch[39m (error) {
+    [31m[1m>[22m[39m[90m 128 |[39m       console[33m.[39merror([32m'Translation error:'[39m[33m,[39m error)[33m;[39m
+     [90m     |[39m               [31m[1m^[22m[39m
+     [90m 129 |[39m       [36mthrow[39m [36mnew[39m [33mError[39m([32m`Translation failed: ${error instanceof Error ? error.message : 'Unknown error'}`[39m)[33m;[39m
+     [90m 130 |[39m     }
+     [90m 131 |[39m   }[0m
+
+      at TranslationService.translateText (src/services/translation.service.ts:128:15)
+      at TranslationService.translateProductInfo (src/services/translation.service.ts:61:28)
+      at generateLabel (src/controllers/label.controller.ts:54:27)
+
+  console.warn
+    Translation failed, using original product data: Error: Translation failed: Request failed with status code 400
+        at TranslationService.translateText (C:\Users\HSJEON\Documents\GitHub\Food Labeller\backend\src\services\translation.service.ts:129:13)
+        at processTicksAndRejections (node:internal/process/task_queues:95:5)
+        at TranslationService.translateProductInfo (C:\Users\HSJEON\Documents\GitHub\Food Labeller\backend\src\services\translation.service.ts:61:28)
+        at generateLabel (C:\Users\HSJEON\Documents\GitHub\Food Labeller\backend\src\controllers\label.controller.ts:54:27)
+
+    [0m [90m 57 |[39m       )[33m;[39m
+     [90m 58 |[39m     } [36mcatch[39m (error) {
+    [31m[1m>[22m[39m[90m 59 |[39m       console[33m.[39mwarn([32m'Translation failed, using original product data:'[39m[33m,[39m error)[33m;[39m
+     [90m    |[39m               [31m[1m^[22m[39m
+     [90m 60 |[39m       [90m// Use original product data if translation fails - wrap it in expected structure[39m
+     [90m 61 |[39m       translatedProduct [33m=[39m {
+     [90m 62 |[39m         originalProduct[33m:[39m complianceCheck[33m.[39mproduct[33m,[39m[0m
+
+      at generateLabel (src/controllers/label.controller.ts:59:15)
+
+  console.error
+    Error checking compliance: Error: Regulations not found for country: EU
+        at ComplianceService.validateProduct (C:\Users\HSJEON\Documents\GitHub\Food Labeller\backend\src\services\compliance.service.ts:31:13)
+        at checkCompliance (C:\Users\HSJEON\Documents\GitHub\Food Labeller\backend\src\controllers\compliance.controller.ts:63:20)
+
+    [0m [90m 76 |[39m     res[33m.[39mstatus([35m200[39m)[33m.[39mjson({ complianceCheck[33m:[39m savedCheck })[33m;[39m
+     [90m 77 |[39m   } [36mcatch[39m (error[33m:[39m any) {
+    [31m[1m>[22m[39m[90m 78 |[39m     console[33m.[39merror([32m'Error checking compliance:'[39m[33m,[39m error)[33m;[39m
+     [90m    |[39m             [31m[1m^[22m[39m
+     [90m 79 |[39m     
+     [90m 80 |[39m     [36mif[39m (error[33m.[39mmessage[33m?[39m[33m.[39mincludes([32m'Regulations not found'[39m)) {
+     [90m 81 |[39m       res[33m.[39mstatus([35m404[39m)[33m.[39mjson({[0m
+
+      at checkCompliance (src/controllers/compliance.controller.ts:78:13)
+
+FAIL src/__tests__/e2e/complete-workflow.e2e.test.ts
+  Complete User Workflow E2E Tests
+    Complete Registration and Login Flow
+      ??should register a new user successfully (248 ms)
+      ??should not allow duplicate registration (7 ms)
+      ??should login with correct credentials (211 ms)
+      ??should reject login with incorrect password (217 ms)
+    Product Creation and Compliance Check Flow
+      ??should create a new product (15 ms)
+      ??should retrieve the created product (8 ms)
+      ??should list all user products (7 ms)
+      ??should update the product (12 ms)
+      ??should perform compliance check for US market (20 ms)
+      ??should retrieve compliance check history (10 ms)
+      ??should retrieve specific compliance check (11 ms)
+    Label Generation Flow
+      ??should generate a PDF label from compliance check (373 ms)
+      ??should verify compliance check was updated with label URL (6 ms)
+    Complete Multi-Country Workflow
+      ??should check compliance for Mexico (10 ms)
+      횞 should check compliance for Canada (14 ms)
+      횞 should generate labels for all countries (203 ms)
+      ??should have complete compliance history for all countries (6 ms)
+    Product Reuse and Saved Product Flow
+      ??should create a second product (8 ms)
+      ??should list both saved products (7 ms)
+      ??should retrieve and reuse saved product for new compliance check (15 ms)
+      ??should delete a product (10 ms)
+      ??should verify product was deleted (7 ms)
+    Error Handling and Edge Cases
+      ??should handle invalid product data gracefully (5 ms)
+      ??should handle compliance check for non-existent product (5 ms)
+      ??should handle label generation for non-existent compliance check (5 ms)
+      ??should reject requests without authentication (5 ms)
+      ??should reject requests with invalid token (3 ms)
+    Regulatory Data Access
+      횞 should get list of supported countries (5 ms)
+      ??should get regulations for specific country (5 ms)
+      ??should handle request for non-existent country regulations (5 ms)
+
+  ??Complete User Workflow E2E Tests ??Complete Multi-Country Workflow ??should check compliance for Canada
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: 404
+
+      288 |         });
+      289 |
+    > 290 |       expect(response.status).toBe(200);
+          |                               ^
+      291 |       const check = response.body.complianceCheck || response.body;
+      292 |       expect(check.targetCountry).toBe('CA');
+      293 |       canadaComplianceCheckId = check.id;
+
+      at Object.<anonymous> (src/__tests__/e2e/complete-workflow.e2e.test.ts:290:31)
+
+  ??Complete User Workflow E2E Tests ??Complete Multi-Country Workflow ??should generate labels for all countries
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: 200
+    Received: 400
+
+      309 |           });
+      310 |
+    > 311 |         expect(response.status).toBe(200);
+          |                                 ^
+      312 |         expect(response.body.length).toBeGreaterThan(0);
+      313 |       }
+      314 |     });
+
+      at Object.<anonymous> (src/__tests__/e2e/complete-workflow.e2e.test.ts:311:33)
+
+  ??Complete User Workflow E2E Tests ??Regulatory Data Access ??should get list of supported countries
+
+    expect(received).toBe(expected) // Object.is equality
+
+    Expected: true
+    Received: false
+
+      494 |       expect(Array.isArray(countries)).toBe(true);
+      495 |       expect(countries.length).toBeGreaterThan(0);
+    > 496 |       expect(countries.some((c: any) => c.countryCode === 'US')).toBe(true);
+          |                                                                  ^
+      497 |     });
+      498 |
+      499 |     it('should get regulations for specific country', async () => {
+
+      at Object.<anonymous> (src/__tests__/e2e/complete-workflow.e2e.test.ts:496:66)
+
+Test Suites: 1 failed, 1 total
+Tests:       3 failed, 27 passed, 30 total
+Snapshots:   0 total
+Time:        3.717 s, estimated 4 s
+Ran all test suites matching complete-workflow.e2e.test.ts.
+npm error Lifecycle script `test` failed with error:
+npm error code 1
+npm error path C:\Users\HSJEON\Documents\GitHub\Food Labeller\backend
+npm error workspace backend@1.0.0
+npm error location C:\Users\HSJEON\Documents\GitHub\Food Labeller\backend
+npm error command failed
+npm error command C:\WINDOWS\system32\cmd.exe /d /s /c jest complete-workflow.e2e.test.ts --runInBand --verbose

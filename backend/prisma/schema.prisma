@@ -1,0 +1,75 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./dev.db"
+}
+
+model User {
+  id               String            @id @default(uuid())
+  email            String            @unique
+  passwordHash     String
+  companyName      String?
+  createdAt        DateTime          @default(now())
+  updatedAt        DateTime          @updatedAt
+  products         Product[]
+  complianceChecks ComplianceCheck[]
+
+  @@map("users")
+}
+
+model Product {
+  id               String            @id @default(uuid())
+  userId           String
+  name             String
+  ingredients      Json // Array of {name: string, percentage?: number, casNumber?: string}
+  allergens        Json // Array of strings
+  nutritionalFacts Json // NutritionalFacts object
+  countryOfOrigin  String
+  createdAt        DateTime          @default(now())
+  updatedAt        DateTime          @updatedAt
+  user             User              @relation(fields: [userId], references: [id], onDelete: Cascade)
+  complianceChecks ComplianceCheck[]
+
+  @@index([userId])
+  @@map("products")
+}
+
+model ComplianceCheck {
+  id                     String   @id @default(uuid())
+  userId                 String
+  productId              String
+  targetCountry          String
+  status                 String // 'approved' | 'warning' | 'prohibited'
+  warnings               Json // Array of ComplianceWarning objects
+  requiredCertifications Json // Array of Certification objects
+  generatedLabelUrl      String?
+  createdAt              DateTime @default(now())
+  user                   User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  product                Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([productId])
+  @@index([targetCountry])
+  @@map("compliance_checks")
+}
+
+model CountryRegulation {
+  id                    String   @id @default(uuid())
+  countryCode           String   @unique
+  countryName           String
+  requiredLanguages     Json // Array of strings
+  bannedIngredients     Json // Array of BannedIngredient objects
+  restrictedIngredients Json // Array of RestrictedIngredient objects
+  labelingRequirements  Json // Array of LabelingRequirement objects
+  requiredMarks         Json // Array of RegulatoryMark objects
+  lastUpdated           DateTime @default(now())
+
+  @@index([countryCode])
+  @@map("country_regulations")
+}
